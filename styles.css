@@ -1,0 +1,231 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Outfit', sans-serif;
+}
+
+body {
+    background-color:#E0E8FF;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    padding: 0 0 0 0;
+    position: relative;  /* ESSENCIAL */
+    overflow-x: hidden; 
+}
+
+.container {
+    width: 450px;
+    height: 697px;
+    flex-shrink: 0;
+    align-items: center;
+    position: relative;
+    justify-content: center;
+    display: flex;
+    margin-top: 108px;
+}
+
+.card {
+    background-color: rgb(255, 255, 255);
+    width: 450px;
+    height: 697px;
+    border-radius: 25px;
+}
+
+.image-music {
+    width: 450px;
+    height: 220px;
+    flex-shrink: 0;
+    margin-bottom: 45px;
+}
+
+.order {
+color: #1F2E55;
+text-align: center;
+font-size: 28px;
+font-weight: 900;
+width: 354px;
+margin: 0px 48px 0 48px;
+}
+
+.order1 {
+    width: 354px;
+    color: #717FA6;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 26px;
+    margin: 17px 48px 0 48px;
+}
+
+.valores1 {
+    width: 354px;
+    height: 98px;
+    flex-shrink: 0;
+    border-radius: 11px;
+    background: #F7F9FF;
+    margin: 20px 48px 0 48px;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    justify-content: space-between;
+}
+
+.icone-music {
+    width: 48px;
+    height: 48px;
+}
+
+.info-plano {
+    display: flex;
+    flex-direction: column;
+    margin-left: 15px;
+    flex: 1;
+}
+
+.anual { 
+    color: #1F2E55;
+    font-size: 16px;
+    font-weight: 900;
+    width: 117.19px;
+    margin: 0;
+}
+
+.valor {
+    margin-top: 6px;
+    color: #717FA6;
+    font-size: 16px;
+    font-weight: 500;
+    width: 92px;
+}
+
+.chance {
+color: #382AE1;
+font-size: 14px;
+font-weight: 700;
+text-decoration-line: underline;
+width: 52px;
+margin-top: 40px;
+margin-bottom: 40px;
+margin-right: 24px;
+cursor: pointer;
+}
+
+.proceed {
+    width: 354px;
+    height: 50px;
+    flex-shrink: 0;
+    border-radius: 11px;
+    background: #382AE1;
+    box-shadow: 0 20px 20px 0 rgba(56, 42, 225, 0.19);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 32px 48px 0 48px;
+    cursor: pointer;
+}
+
+.proceed h1 {
+    color: #FFF;
+    font-size: 15px;
+    font-weight: 700;
+    width: 150px;
+    cursor: pointer;
+}
+
+.cancel {
+    color: #717FA6;
+    font-size: 15px;
+    font-weight: 900;
+    text-align: center;
+    margin-top: 32px;
+    cursor: pointer;
+}
+.path {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 427.33px;
+    flex-shrink: 0;
+}
+
+.proceed:active {
+    background-color: #766CF1;
+}
+@media screen and (max-width: 980px) {
+  body {
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+  }
+
+  .card {
+    width: 327px;
+    height: 600px;
+  }
+
+  .image-music {
+    width: 100%;
+    height: auto;
+  }
+
+  .order1 {
+    width: 263px;
+    margin-left: 32px;
+    font-size: 15px;
+  }
+
+  .order {
+    width: 263px;
+    margin-left: 32px;
+    font-size: 22px;
+  }
+
+  .valores1 {
+    width: 279px;
+    height: 81px;
+    gap: 10px;
+    margin: 24px auto 0 auto;
+  }
+
+  .anual {
+    width: 88.662px;
+    font-size: 14px;
+  }
+
+  .valor {
+    font-size: 14px;
+    width: 81px;
+  }
+
+  .chance {
+    width: 48px;
+    font-size: 13px;
+    margin-left: 25px;
+  }
+
+  .proceed {
+    width: 279px;
+    height: 50px;
+    margin: 24px auto 0 auto;
+  }
+
+  .path {
+    width: 100%;
+  }
+}
